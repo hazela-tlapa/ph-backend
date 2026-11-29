@@ -153,7 +153,7 @@ async def get_history():
 
 @app.get("/api/state")
 async def get_state():
-    return state.dict()
+    return state.__dict__
 
 @app.websocket("/ws")
 async def websocket_endpoint(websocket: WebSocket):
